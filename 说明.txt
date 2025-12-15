@@ -1,0 +1,15 @@
+作者水平有限，难免存在疏漏，系统在使用的过程中可能存在没有发现的bug。
+
+系统所用技术栈：
+前端：vue2，axios, element
+后端：spring，maven，mybatis
+
+数据库操作
+在正式启动项目之前，需要先在自己的MySQL中创建一个名叫teaching-manager数据库，
+运行该目录下的那个sql脚本，创建基本的表结构
+
+前后端常用文件所在路径
+后端： .\teaching-manager-bk\src\main\resources\application.properties 	（注：用来设置数据库连接、日志输出等配置信息）
+前端：.\teaching-manager-ui\Pc\teaching-manager-pc-ui\src\utils\request.js	  (注：用来设置对后端资源的基本请求路径，请求头等信息）
+在正式运行项目时，需要将上面两个文件中的一些信息进行修改。
+后端的那个文件需要修改数据库的连接信息，前端那个文件需要修改文件中的baseURL（对后端资源的基本请求路径）
